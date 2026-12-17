@@ -1,23 +1,13 @@
-# TRADEVERSE AI — Forex Demo Terminal
+# TRADEVERSE AI — Forex Learning Terminal
 
-A local, educational Forex trading simulator. All balances, quotes, orders, and P/L are virtual and simulated. There is no broker connection and no real-money functionality.
-
-## Requirements
-- Node.js 20 or newer
-- VS Code (recommended)
+A mobile-friendly educational Forex paper-trading simulator. Every quote, candle, order, balance and performance figure is generated demo data. It is not connected to a broker or a real market feed and cannot place real trades.
 
 ## Run locally
-1. Extract this ZIP.
-2. Open the extracted `TRADEVERSE-AI` folder in VS Code.
-3. Open Terminal → New Terminal.
-4. Run:
 
 ```powershell
 npm install
 npm run dev
 ```
-
-5. Open the local URL printed by Vite (usually http://localhost:5173).
 
 ## Production build
 
@@ -26,25 +16,26 @@ npm run build
 npm run preview
 ```
 
-## Included
-- Simulated Forex prices for major and selected cross pairs.
-- Candlestick chart using TradingView Lightweight Charts.
-- BUY / SELL demo positions.
-- Floating and realized P/L calculation.
-- Position closing.
-- Optional Stop Loss / Take Profit checks.
-- $10,000 initial virtual balance.
-- Unlimited $10,000 virtual refill.
-- Local browser persistence.
-- Responsive dark trading terminal.
+## Features
 
-## Important demo notes
-- Prices are generated locally and are NOT real market quotes.
-- The "DEMO STREAM CONNECTED" status means the local simulation is running.
-- The simplified margin and pip-value assumptions are for learning only.
-- This project is not connected to a broker and cannot execute real trades.
-- Browser localStorage is suitable only for this single-user learning prototype, not secure multi-user accounts.
+- 16 major and minor currency pairs with a local simulated quote stream.
+- Incrementally updated candlestick chart with 1m, 5m, 15m, 30m, 1h, 4h and 1D timeframes.
+- Bid/ask spread, BUY/LONG and SELL/SHORT paper positions.
+- Simplified margin reservation, equity, free margin and floating P/L.
+- Manual close, Stop Loss and Take Profit demo triggers.
+- Market orders and pending Limit/Stop demo orders.
+- Watchlist, CSV trade-history export and account analytics.
+- Forex Learning Academy with lesson progress.
+- Free $10,000 virtual refill; refills are excluded from demo trading P/L.
+- A practice observation timer from 5 seconds to 5 minutes. It only reminds learners to review the chart; it never settles or closes a trade automatically.
+- Local browser persistence and migration from the previous demo-account format without resetting the saved balance, open positions, history or refill records.
+- Responsive desktop and mobile layouts.
+- Future premium-learning roadmap placeholder only; no subscription or payment is active.
 
-## Troubleshooting
-If dependencies fail to install, use Node.js 20+ and run `npm install` again.
-If the chart package reports a version issue, delete `node_modules` and `package-lock.json`, then run `npm install`.
+## Simulation notes
+
+- Prices are generated locally and are not live quotations.
+- Lot, pip-value and margin conventions are educational approximations, not broker calculations.
+- Local storage is a single-browser prototype, not a secure multi-user account system.
+- Demo results do not predict real-world trading performance.
+- No real-money deposits, withdrawals, broker connection or investment recommendations are provided.
